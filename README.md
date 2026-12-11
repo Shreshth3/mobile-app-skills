@@ -2,7 +2,7 @@
 
 AI skills that check your mobile app **before** you submit it to the Apple App Store or Google Play, so you can fix problems now instead of getting rejected later.
 
-Works with **Claude Code**, **Codex** and **Gemini CLI**. Every tool gets the exact same skill.
+Works with **Claude Code**, **Codex**, **Antigravity** and **Gemini CLI**. Every tool gets the exact same skill.
 
 ## What's inside
 
@@ -14,7 +14,7 @@ Works with **Claude Code**, **Codex** and **Gemini CLI**. Every tool gets the ex
 
 ### Easiest: let your AI do it
 
-Open Claude Code, Codex or Gemini CLI and paste this:
+Open Claude Code, Codex, Antigravity or Gemini CLI and paste this:
 
 > Clone https://github.com/Shreshth3/mobile-app-skills into a folder on my computer, then install its skills by following the "Setup" section of its README. Tell me when it's done.
 
@@ -43,10 +43,10 @@ The installer copies each skill folder from `skills/` into:
 | Tool | Folder |
 |---|---|
 | Claude Code | `~/.claude/skills/` |
-| Codex | `~/.agents/skills/` |
+| Codex and Antigravity | `~/.agents/skills/` |
 | Gemini CLI | `~/.gemini/skills/` |
 
-(For AI agents doing the setup: if you can't run the script, just copy each folder in `skills/` into those three folders yourself. Older Codex versions use `~/.codex/skills/` instead of `~/.agents/skills/`.)
+(For AI agents doing the setup: if you can't run the script, just copy each folder in `skills/` into those folders yourself. Older Codex versions use `~/.codex/skills/` instead of `~/.agents/skills/`.)
 
 ## How to use it
 

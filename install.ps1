@@ -4,7 +4,7 @@ $ErrorActionPreference = "Stop"
 $RepoDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Targets = @(
   (Join-Path $HOME ".claude\skills"),   # Claude Code
-  (Join-Path $HOME ".agents\skills"),   # Codex
+  (Join-Path $HOME ".agents\skills"),   # Codex + Antigravity
   (Join-Path $HOME ".gemini\skills")    # Gemini CLI
 )
 Get-ChildItem -Directory (Join-Path $RepoDir "skills") | ForEach-Object {
@@ -18,4 +18,4 @@ Get-ChildItem -Directory (Join-Path $RepoDir "skills") | ForEach-Object {
   }
 }
 Write-Host ""
-Write-Host "Done! Restart Claude Code / Codex / Gemini so they pick up the new skill."
+Write-Host "Done! Restart Claude Code / Codex / Antigravity / Gemini so they pick up the new skill."

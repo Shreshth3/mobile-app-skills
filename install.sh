@@ -7,7 +7,7 @@ REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 # Where each tool looks for personal (all-project) skills:
 #   Claude Code -> ~/.claude/skills
-#   Codex       -> ~/.agents/skills
+#   Codex + Antigravity -> ~/.agents/skills
 #   Gemini CLI  -> ~/.gemini/skills
 TARGETS=("$HOME/.claude/skills" "$HOME/.agents/skills" "$HOME/.gemini/skills")
 
@@ -22,4 +22,4 @@ for skill in "$REPO_DIR"/skills/*/; do
 done
 
 echo
-echo "Done! Restart Claude Code / Codex / Gemini so they pick up the new skill."
+echo "Done! Restart Claude Code / Codex / Antigravity / Gemini so they pick up the new skill."
